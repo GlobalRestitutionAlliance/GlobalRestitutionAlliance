@@ -18,14 +18,15 @@ The Global Restitution Alliance (GRA) maintains a comprehensive, open-source leg
 | **Asia** | 48 | 48 jurisdiction repositories (including Middle East/GCC) |
 | **Pacific Islands** | 18 | 14 sovereign nations + 4 US territories (Guam, USVI, American Samoa, CNMI) |
 | **Polynesia (Hawaii)** | 1 | Hawaii master framework; `moana` retained as the native Polynesian term |
-| **New Guinea - Oppressor Masters** | 4 | Netherlands (1600s-1962), Japan (1942-45), Australia/Britain (1884-1975), Germany (1884-1914): `pacific-nl-...`, `pacific-jp-...`, `pacific-au-...`, `pacific-de-new-guinea-master-litigation` |
+| **New Guinea - Oppressor Masters** | 5 | Netherlands (1600s-1962), Japan (1942-45), Australia/Britain (1884-1975), Germany (1884-1914), Portugal/Spain (1526-1700s): `pacific-nl-...`, `pacific-jp-...`, `pacific-au-...`, `pacific-de-new-guinea-master-litigation`, `pacific-pt-new-guinea-master-litigation` |
+| **Bougainville (self-determining)** | 1 | Independent polity-in-waiting (2019 referendum); `pacific-pg-bougainville-master-litigation` |
 | **African American Reparations** | 10 | Descendants of enslaved Africans in the US: master framework + 9 targeted filings |
 | **Domestic Victims** | 4 | Japanese American internees, nuclear downwinders, Guantanamo detainees, extraordinary rendition victims |
 | **Current Events (West Papua)** | 10 | Arms-transfer and unrest investigations across 10 Pacific repositories |
 | **North America (Current Event)** | 1 | Middletown, Iowa lead azide detonation |
 | **Operations & Meta** | 3 | Organization profile, meta-repo registry, torrent mirroring |
 
-**Total: 784 repositories** (actively uploading)
+**Total: 786 repositories** (actively uploading)
 
 ### Repository Contents
 
@@ -545,7 +546,7 @@ git tag -v v1.0.0
 
 | Metric | Value |
 |--------|-------|
-| **Total Repositories** | 784 |
+| **Total Repositories** | 786 |
 | **Total Files** | 33,000+ |
 | **Total Lines** | 2.4M+ |
 | **Restitution Pool (Aggregate)** | $6.5T+ |
@@ -574,4 +575,4 @@ We welcome contributions from legal scholars, historians, technologists, and aff
 
 ---
 
-*Last updated: 2026-12-21 | 784 repositories | 7 regions | 6 continents | 193/193 UN members mapped*
+*Last updated: 2026-12-21 | 786 repositories | 7 regions | 6 continents | 193/193 UN members mapped*
