@@ -2,7 +2,7 @@
 
 **Open-source litigation infrastructure for historical justice, reparations, and restitution.**
 
-Global Restitution Alliance (GRA) maintains ready-to-use campaign frameworks across 779 repositories - giving communities, counsel, and partner organizations a structured starting point for research, evidence organization, and claims development.
+Global Restitution Alliance (GRA) maintains ready-to-use campaign frameworks across 780 repositories - giving communities, counsel, and partner organizations a structured starting point for research, evidence organization, and claims development.
 
 ## Current Status
 
@@ -22,13 +22,14 @@ Global Restitution Alliance (GRA) maintains ready-to-use campaign frameworks acr
 | **Africa** | 54 | All 54 AU member states (ISO 3166-1 Alpha-2 mapped) |
 | **Asia** | 48 | 48 jurisdiction repositories (including Middle East/GCC) |
 | **Pacific Islands** | 18 | 14 sovereign nations + 4 US territories (Guam, USVI, American Samoa, CNMI) |
+| **Polynesia (Hawaii)** | 1 | Hawaii master framework; `moana` retained as the native Polynesian term |
 | **African American Reparations** | 10 | Descendants of enslaved Africans in the US: master framework + 9 targeted filings (7 states, 2 corporate actors) |
 | **Domestic Victims** | 4 | Japanese American internees, nuclear downwinders, Guantanamo detainees, extraordinary rendition victims |
-| **Current Events (West Papua)** | 10 | Arms-transfer and unrest investigations: 9 moana-melanesia repositories + 1 moana-melanesia master |
+| **Current Events (West Papua)** | 10 | Arms-transfer and unrest investigations across 10 Pacific repositories |
 | **North America (Current Event)** | 1 | Middletown, Iowa lead azide detonation |
 | **Operations & Meta** | 3 | Organization profile, meta-repo registry, torrent mirroring |
 
-**Total: 779 repositories** (actively uploading)
+**Total: 780 repositories** (actively uploading)
 
 ### Repository Contents
 
@@ -1017,23 +1018,23 @@ Each jurisdiction below expands to show all repositories in that continental the
 
 ---
 
-###  **Current Events: West Papua (Melanesia)**
+###  **Current Events: West Papua**
 
 <details>
 <summary><strong>View All 10 West Papua Current-Event Repositories</strong></summary>
 
 | Jurisdiction | Repository | Pool | Key Issues |
 |--------------|------------|------|------------|
-| West Papua (master) | `moana-melanesia-us-id-west-papua-december-2026-unrest-master-litigation` | TBD (valuation pending) | Master framework for current-event West Papua claims |
-| Melanesia / New Guinea (master) | `moana-melanesia-id-west-papua-master-litigation` | TBD (valuation pending) | Regional master litigation framework |
-| Belgium - M113 rockets | `moana-melanesia-be-id-west-papua-m113-rockets-master-litigation` | TBD (valuation pending) | Arms transfers; verification required |
-| Switzerland - small arms | `moana-melanesia-ch-id-west-papua-small-arms-master-litigation` | TBD (valuation pending) | Arms transfers; verification required |
-| Germany - Leopard tanks | `moana-melanesia-de-id-west-papua-leopard-tanks-master-litigation` | TBD (valuation pending) | Arms transfers; verification required |
-| France - Thales arms transfers | `moana-melanesia-fr-id-west-papua-thales-arms-transfers-master-litigation` | TBD (valuation pending) | Arms transfers; verification required |
-| United Kingdom - BP Tangguh arms | `moana-melanesia-gb-id-west-papua-bp-tangguh-arms-master-litigation` | TBD (valuation pending) | Arms transfers; verification required |
-| Israel - surveillance arms supply | `moana-melanesia-il-id-west-papua-surveillance-arms-supply-master-litigation` | TBD (valuation pending) | Arms transfers; verification required |
-| Serbia - Krusik mortars | `moana-melanesia-rs-id-west-papua-krusik-mortars-master-litigation` | TBD (valuation pending) | Arms transfers; verification required |
-| Russia - arms exports (Biak) | `moana-melanesia-ru-id-west-papua-arms-exports-biak-master-litigation` | TBD (valuation pending) | Arms transfers; verification required |
+| West Papua - December 2026 unrest (master) | `pacific-us-west-papua-december-2026-unrest-master-litigation` | TBD (valuation pending) | Master framework for current-event West Papua claims |
+| West Papua (historical master) | `pacific-id-west-papua-master-litigation` | TBD (valuation pending) | Regional master litigation framework |
+| Belgium - M113 rockets | `pacific-be-west-papua-m113-rockets-master-litigation` | TBD (valuation pending) | Arms transfers; verification required |
+| Switzerland - small arms | `pacific-ch-west-papua-small-arms-master-litigation` | TBD (valuation pending) | Arms transfers; verification required |
+| Germany - Leopard tanks | `pacific-de-west-papua-leopard-tanks-master-litigation` | TBD (valuation pending) | Arms transfers; verification required |
+| France - Thales arms transfers | `pacific-fr-west-papua-thales-arms-transfers-master-litigation` | TBD (valuation pending) | Arms transfers; verification required |
+| United Kingdom - BP Tangguh arms | `pacific-gb-west-papua-bp-tangguh-arms-master-litigation` | TBD (valuation pending) | Arms transfers; verification required |
+| Israel - surveillance arms supply | `pacific-il-west-papua-surveillance-arms-supply-master-litigation` | TBD (valuation pending) | Arms transfers; verification required |
+| Serbia - Krusik mortars | `pacific-rs-west-papua-krusik-mortars-master-litigation` | TBD (valuation pending) | Arms transfers; verification required |
+| Russia - arms exports (Biak) | `pacific-ru-west-papua-arms-exports-biak-master-litigation` | TBD (valuation pending) | Arms transfers; verification required |
 
 </details>
 
@@ -1122,7 +1123,7 @@ git tag -v v1.0.0
 
 | Metric | Value |
 |--------|-------|
-| **Total Repositories** | 779 |
+| **Total Repositories** | 780 |
 | **Total Files** | 33,000+ |
 | **Total Lines** | 2.4M+ |
 | **Restitution Pool (Aggregate)** | $6.5T+ |
@@ -1151,4 +1152,4 @@ We welcome contributions from legal scholars, historians, technologists, and aff
 
 ---
 
-*Last updated: 2026-12-20 | 779 repositories | 7 regions | 6 continents | GRA litigation framework parity rollout in progress across all campaign workspaces*
+*Last updated: 2026-12-21 | 780 repositories | 7 regions | 6 continents | GRA litigation framework parity rollout in progress across all campaign workspaces*
