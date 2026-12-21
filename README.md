@@ -1024,16 +1024,16 @@ Each jurisdiction below expands to show all repositories in that continental the
 
 | Jurisdiction | Repository | Pool | Key Issues |
 |--------------|------------|------|------------|
-| West Papua (master) | `current-pacific-us-west-papua-master-litigation` | TBD (valuation pending) | Master framework for current-event West Papua claims |
-| Melanesia / New Guinea (master) | `melanesia-id-west-papua-new-guinea-master-litigation` | TBD (valuation pending) | Regional master litigation framework |
-| Belgium - M113 rockets | `current-pacific-be-id-west-papua-m113-rockets` | TBD (valuation pending) | Arms transfers; verification required |
-| Switzerland - small arms | `current-pacific-ch-id-west-papua-small-arms` | TBD (valuation pending) | Arms transfers; verification required |
-| Germany - Leopard tanks | `current-pacific-de-id-west-papua-leopard-tanks` | TBD (valuation pending) | Arms transfers; verification required |
-| France - Thales arms transfers | `current-pacific-fr-id-west-papua-thales-arms-transfers` | TBD (valuation pending) | Arms transfers; verification required |
-| United Kingdom - BP Tangguh arms | `current-pacific-gb-id-west-papua-bp-tangguh-arms` | TBD (valuation pending) | Arms transfers; verification required |
-| Israel - surveillance arms supply | `current-pacific-il-id-west-papua-surveillance-arms-supply` | TBD (valuation pending) | Arms transfers; verification required |
-| Serbia - Krusik mortars | `current-pacific-rs-id-west-papua-krusik-mortars` | TBD (valuation pending) | Arms transfers; verification required |
-| Russia - arms exports (Biak) | `current-pacific-ru-id-west-papua-arms-exports-biak` | TBD (valuation pending) | Arms transfers; verification required |
+| West Papua (master) | `moana-melanesia-us-id-west-papua-december-2026-unrest-master-litigation` | TBD (valuation pending) | Master framework for current-event West Papua claims |
+| Melanesia / New Guinea (master) | `moana-melanesia-id-west-papua-master-litigation` | TBD (valuation pending) | Regional master litigation framework |
+| Belgium - M113 rockets | `moana-melanesia-be-id-west-papua-m113-rockets-master-litigation` | TBD (valuation pending) | Arms transfers; verification required |
+| Switzerland - small arms | `moana-melanesia-ch-id-west-papua-small-arms-master-litigation` | TBD (valuation pending) | Arms transfers; verification required |
+| Germany - Leopard tanks | `moana-melanesia-de-id-west-papua-leopard-tanks-master-litigation` | TBD (valuation pending) | Arms transfers; verification required |
+| France - Thales arms transfers | `moana-melanesia-fr-id-west-papua-thales-arms-transfers-master-litigation` | TBD (valuation pending) | Arms transfers; verification required |
+| United Kingdom - BP Tangguh arms | `moana-melanesia-gb-id-west-papua-bp-tangguh-arms-master-litigation` | TBD (valuation pending) | Arms transfers; verification required |
+| Israel - surveillance arms supply | `moana-melanesia-il-id-west-papua-surveillance-arms-supply-master-litigation` | TBD (valuation pending) | Arms transfers; verification required |
+| Serbia - Krusik mortars | `moana-melanesia-rs-id-west-papua-krusik-mortars-master-litigation` | TBD (valuation pending) | Arms transfers; verification required |
+| Russia - arms exports (Biak) | `moana-melanesia-ru-id-west-papua-arms-exports-biak-master-litigation` | TBD (valuation pending) | Arms transfers; verification required |
 
 </details>
 
