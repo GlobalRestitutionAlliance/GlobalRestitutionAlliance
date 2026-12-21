@@ -19,7 +19,7 @@ The Global Restitution Alliance (GRA) maintains a comprehensive, open-source leg
 | **Pacific Islands** | 18 | 14 sovereign nations + 4 US territories (Guam, USVI, American Samoa, CNMI) |
 | **African American Reparations** | 10 | Descendants of enslaved Africans in the US: master framework + 9 targeted filings |
 | **Domestic Victims** | 4 | Japanese American internees, nuclear downwinders, Guantanamo detainees, extraordinary rendition victims |
-| **Current Events (West Papua)** | 10 | Arms-transfer and unrest investigations: 9 current-pacific repositories + 1 Melanesia master |
+| **Current Events (West Papua)** | 10 | Arms-transfer and unrest investigations: 9 moana-melanesia repositories + 1 moana-melanesia master |
 | **North America (Current Event)** | 1 | Middletown, Iowa lead azide detonation |
 | **Operations & Meta** | 3 | Organization profile, meta-repo registry, torrent mirroring |
 
@@ -89,7 +89,6 @@ Each jurisdiction below expands to show all repositories in that continental the
 | Agua Caliente Band of Cahuilla Indians | CA | `turtle-island-us-ca-agua-caliente-band-of-cahuilla-indians-o-master-litigation` | $25B | Water rights, gaming |
 | Alturas Indian Rancheria | CA | `turtle-island-us-ca-alturas-indian-rancheria-california-master-litigation` | $25B | Land restoration |
 | Augustine Band of Cahuilla Indians | CA | `turtle-island-us-ca-augustine-band-of-cahuilla-indians-calif-master-litigation` | $25B | Land restoration |
-| Barona Band of Mission Indians | CA | `turtle-island-ca-barona-band-of-mission-indians-master-litigation` | $25B | Gaming, water |
 | Bear River Band of Rohnerville Rancheria | CA | `turtle-island-us-ca-bear-river-band-of-the-rohnerville-ranch-master-litigation` | $25B | Salmon, lands |
 | ... and 98 more | | | | |
 

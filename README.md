@@ -24,7 +24,7 @@ Global Restitution Alliance (GRA) maintains ready-to-use campaign frameworks acr
 | **Pacific Islands** | 18 | 14 sovereign nations + 4 US territories (Guam, USVI, American Samoa, CNMI) |
 | **African American Reparations** | 10 | Descendants of enslaved Africans in the US: master framework + 9 targeted filings (7 states, 2 corporate actors) |
 | **Domestic Victims** | 4 | Japanese American internees, nuclear downwinders, Guantanamo detainees, extraordinary rendition victims |
-| **Current Events (West Papua)** | 10 | Arms-transfer and unrest investigations: 9 current-pacific repositories + 1 Melanesia master |
+| **Current Events (West Papua)** | 10 | Arms-transfer and unrest investigations: 9 moana-melanesia repositories + 1 moana-melanesia master |
 | **North America (Current Event)** | 1 | Middletown, Iowa lead azide detonation |
 | **Operations & Meta** | 3 | Organization profile, meta-repo registry, torrent mirroring |
 
