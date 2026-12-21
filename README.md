@@ -2,7 +2,7 @@
 
 **Open-source litigation infrastructure for historical justice, reparations, and restitution.**
 
-Global Restitution Alliance (GRA) maintains ready-to-use campaign frameworks across 756 repositories - giving communities, counsel, and partner organizations a structured starting point for research, evidence organization, and claims development.
+Global Restitution Alliance (GRA) maintains ready-to-use campaign frameworks across 779 repositories - giving communities, counsel, and partner organizations a structured starting point for research, evidence organization, and claims development.
 
 ## Current Status
 
@@ -20,12 +20,15 @@ Global Restitution Alliance (GRA) maintains ready-to-use campaign frameworks acr
 | **Turtle Island (Indigenous Nations)** | 597 | BIA-recognized tribes across 12 regions: Alaska (228), Pacific (103), Western (53), Northwest (45), Eastern (37), Midwest (36), Southwest (25), Southern Plains (24), Eastern Oklahoma (20), Great Plains (16), Rocky Mountain (9), Navajo (1) |
 | **Latin America** | 34 | All 33 sovereign nations + Puerto Rico (US territory) |
 | **Africa** | 54 | All 54 AU member states (ISO 3166-1 Alpha-2 mapped) |
-| **Asia** | 49 | All 49 UN member states (including Middle East/GCC) |
+| **Asia** | 48 | 48 jurisdiction repositories (including Middle East/GCC); Israel repository pending upload |
 | **Pacific Islands** | 18 | 14 sovereign nations + 4 US territories (Guam, USVI, American Samoa, CNMI) |
-| **African American Reparations** | 1 | Descendants of enslaved Africans in the US |
+| **African American Reparations** | 10 | Descendants of enslaved Africans in the US: master framework + 9 targeted filings (7 states, 2 corporate actors) |
 | **Domestic Victims** | 4 | Japanese American internees, nuclear downwinders, Guantanamo detainees, extraordinary rendition victims |
+| **Current Events (West Papua)** | 10 | Arms-transfer and unrest investigations: 9 current-pacific repositories + 1 Melanesia master |
+| **North America (Current Event)** | 1 | Middletown, Iowa lead azide detonation |
+| **Operations & Meta** | 3 | Organization profile, meta-repo registry, torrent mirroring |
 
-**Total: 756 repositories** (actively uploading)
+**Total: 779 repositories** (actively uploading)
 
 ### Repository Contents
 
@@ -774,60 +777,60 @@ Each jurisdiction below expands to show all repositories in that continental the
 
 | Country | ISO | Repository | Pool | Key Issues |
 |---------|-----|------------|------|------------|
-| Algeria | DZ | `africa-dz-algeria-master-litigation` | TBD (valuation pending) | Hydrocarbons, civil war legacy |
-| Angola | AO | `africa-ao-angola-master-litigation` | TBD (valuation pending) | Oil/diamonds, civil war |
-| Benin | BJ | `africa-bj-benin-master-litigation` | TBD (valuation pending) | Democratic transition |
-| Botswana | BW | `africa-bw-botswana-master-litigation` | TBD (valuation pending) | Diamond economy, stable democracy |
-| Burkina Faso | BF | `africa-bf-burkina-faso-master-litigation` | TBD (valuation pending) | Sahel crisis, coups |
-| Burundi | BI | `africa-bi-burundi-master-litigation` | TBD (valuation pending) | Genocide, civil war |
-| Cabo Verde | CV | `africa-cv-cabo-verde-master-litigation` | TBD (valuation pending) | Climate, diaspora |
-| Cameroon | CM | `africa-cm-cameroon-master-litigation` | TBD (valuation pending) | Anglophone crisis, oil |
-| Central African Republic | CF | `africa-cf-central-african-republic-master-litigation` | TBD (valuation pending) | Minerals, conflict |
-| Chad | TD | `africa-td-chad-master-litigation` | TBD (valuation pending) | Oil, Sahel instability |
-| Comoros | KM | `africa-km-comoros-master-litigation` | TBD (valuation pending) | Political instability |
-| Congo (Republic) | CG | `africa-cg-congo-republic-of-the-master-litigation` | TBD (valuation pending) | Oil, civil war |
-| Congo (DRC) | CD | `africa-cd-congo-democratic-republic-of-the-master-litigation` | TBD (valuation pending) | Cobalt/coltan, wars |
-| Cte d'Ivoire | CI | `africa-ci-cote-divoire-master-litigation` | TBD (valuation pending) | Cocoa, crises |
-| Djibouti | DJ | `africa-dj-djibouti-master-litigation` | TBD (valuation pending) | Military bases, port |
-| Egypt | EG | `africa-eg-egypt-master-litigation` | TBD (valuation pending) | Suez, Nile, revolution |
-| Equatorial Guinea | GQ | `africa-gq-equatorial-guinea-master-litigation` | TBD (valuation pending) | Oil, human rights |
-| Eritrea | ER | `africa-er-eritrea-master-litigation` | TBD (valuation pending) | Border war, isolation |
-| Eswatini | SZ | `africa-sz-eswatini-master-litigation` | TBD (valuation pending) | Monarchy, HIV/AIDS |
-| Ethiopia | ET | `africa-et-ethiopia-master-litigation` | TBD (valuation pending) | Tigray war, GERD |
-| Gabon | GA | `africa-ga-gabon-master-litigation` | TBD (valuation pending) | Oil, coup |
-| Gambia | GM | `africa-gm-gambia-master-litigation` | TBD (valuation pending) | Democratic transition |
-| Ghana | GH | `africa-gh-ghana-master-litigation` | TBD (valuation pending) | Gold/cocoa, first independence |
-| Guinea | GN | `africa-gn-guinea-master-litigation` | TBD (valuation pending) | Bauxite, coup |
-| Guinea-Bissau | GW | `africa-gw-guinea-bissau-master-litigation` | TBD (valuation pending) | Cashew, instability |
-| Kenya | KE | `africa-ke-kenya-master-litigation` | TBD (valuation pending) | Tech hub, post-election violence |
-| Lesotho | LS | `africa-ls-lesotho-master-litigation` | TBD (valuation pending) | Water exports |
-| Liberia | LR | `africa-lr-liberia-master-litigation` | TBD (valuation pending) | First republic, civil wars |
-| Libya | LY | `africa-ly-libya-master-litigation` | TBD (valuation pending) | Oil, NATO intervention |
-| Madagascar | MG | `africa-mg-madagascar-master-litigation` | TBD (valuation pending) | Biodiversity, crises |
-| Malawi | MW | `africa-mw-malawi-master-litigation` | TBD (valuation pending) | Agriculture, lake disputes |
-| Mali | ML | `africa-ml-mali-master-litigation` | TBD (valuation pending) | Sahel, gold, coups |
-| Mauritania | MR | `africa-mr-mauritania-master-litigation` | TBD (valuation pending) | Iron ore, slavery legacy |
-| Mauritius | MU | `africa-mu-mauritius-master-litigation` | TBD (valuation pending) | Financial hub, Chagos/ICJ |
-| Morocco | MA | `africa-ma-morocco-master-litigation` | TBD (valuation pending) | Western Sahara, phosphate |
-| Mozambique | MZ | `africa-mz-mozambique-master-litigation` | TBD (valuation pending) | Gas, civil war |
-| Namibia | NA | `africa-na-namibia-master-litigation` | TBD (valuation pending) | Uranium, German genocide |
-| Niger | NE | `africa-ne-niger-master-litigation` | TBD (valuation pending) | Uranium, coup |
-| Nigeria | NG | `africa-ng-nigeria-master-litigation` | TBD (valuation pending) | Oil, Biafra, largest economy |
-| Rwanda | RW | `africa-rw-rwanda-master-litigation` | TBD (valuation pending) | Genocide, recovery |
-| So Tom & Prncipe | ST | `africa-st-sao-tome-and-principe-master-litigation` | TBD (valuation pending) | Cocoa, small island |
-| Senegal | SN | `africa-sn-senegal-master-litigation` | TBD (valuation pending) | Stable democracy |
-| Seychelles | SC | `africa-sc-seychelles-master-litigation` | TBD (valuation pending) | Tourism, marine resources |
-| Sierra Leone | SL | `africa-sl-sierra-leone-master-litigation` | TBD (valuation pending) | Blood diamonds, civil war |
-| Somalia | SO | `africa-so-somalia-master-litigation` | TBD (valuation pending) | State collapse, piracy |
-| South Africa | ZA | `africa-za-south-africa-master-litigation` | TBD (valuation pending) | Apartheid, gold/platinum |
-| South Sudan | SS | `africa-ss-south-sudan-master-litigation` | TBD (valuation pending) | Oil, civil war |
-| Sudan | SD | `africa-sd-sudan-master-litigation` | TBD (valuation pending) | Secession, war, gold |
-| Tanzania | TZ | `africa-tz-tanzania-master-litigation` | TBD (valuation pending) | Gas, stability |
-| Togo | TG | `africa-tg-togo-master-litigation` | TBD (valuation pending) | Phosphate, dynasty |
-| Tunisia | TN | `africa-tn-tunisia-master-litigation` | TBD (valuation pending) | Arab Spring, democracy |
-| Uganda | UG | `africa-ug-uganda-master-litigation` | TBD (valuation pending) | Oil, Museveni |
-| Zambia | ZM | `africa-zm-zambia-master-litigation` | TBD (valuation pending) | Copper, debt |
-| Zimbabwe | ZW | `africa-zw-zimbabwe-master-litigation` | TBD (valuation pending) | Land reform, hyperinflation |
+| Algeria | DZ | `africa-us-dz-algeria-master-litigation` | TBD (valuation pending) | Hydrocarbons, civil war legacy |
+| Angola | AO | `africa-us-ao-angola-master-litigation` | TBD (valuation pending) | Oil/diamonds, civil war |
+| Benin | BJ | `africa-us-bj-benin-master-litigation` | TBD (valuation pending) | Democratic transition |
+| Botswana | BW | `africa-us-bw-botswana-master-litigation` | TBD (valuation pending) | Diamond economy, stable democracy |
+| Burkina Faso | BF | `africa-us-bf-burkina-faso-master-litigation` | TBD (valuation pending) | Sahel crisis, coups |
+| Burundi | BI | `africa-us-bi-burundi-master-litigation` | TBD (valuation pending) | Genocide, civil war |
+| Cabo Verde | CV | `africa-us-cv-cabo-verde-master-litigation` | TBD (valuation pending) | Climate, diaspora |
+| Cameroon | CM | `africa-us-cm-cameroon-master-litigation` | TBD (valuation pending) | Anglophone crisis, oil |
+| Central African Republic | CF | `africa-us-cf-central-african-republic-master-litigation` | TBD (valuation pending) | Minerals, conflict |
+| Chad | TD | `africa-us-td-chad-master-litigation` | TBD (valuation pending) | Oil, Sahel instability |
+| Comoros | KM | `africa-us-km-comoros-master-litigation` | TBD (valuation pending) | Political instability |
+| Congo (Republic) | CG | `africa-us-cg-congo-republic-of-the-master-litigation` | TBD (valuation pending) | Oil, civil war |
+| Congo (DRC) | CD | `africa-us-cd-congo-democratic-republic-of-the-master-litigation` | TBD (valuation pending) | Cobalt/coltan, wars |
+| Cte d'Ivoire | CI | `africa-us-ci-cote-divoire-master-litigation` | TBD (valuation pending) | Cocoa, crises |
+| Djibouti | DJ | `africa-us-dj-djibouti-master-litigation` | TBD (valuation pending) | Military bases, port |
+| Egypt | EG | `africa-us-eg-egypt-master-litigation` | TBD (valuation pending) | Suez, Nile, revolution |
+| Equatorial Guinea | GQ | `africa-us-gq-equatorial-guinea-master-litigation` | TBD (valuation pending) | Oil, human rights |
+| Eritrea | ER | `africa-us-er-eritrea-master-litigation` | TBD (valuation pending) | Border war, isolation |
+| Eswatini | SZ | `africa-us-sz-eswatini-master-litigation` | TBD (valuation pending) | Monarchy, HIV/AIDS |
+| Ethiopia | ET | `africa-us-et-ethiopia-master-litigation` | TBD (valuation pending) | Tigray war, GERD |
+| Gabon | GA | `africa-us-ga-gabon-master-litigation` | TBD (valuation pending) | Oil, coup |
+| Gambia | GM | `africa-us-gm-gambia-master-litigation` | TBD (valuation pending) | Democratic transition |
+| Ghana | GH | `africa-us-gh-ghana-master-litigation` | TBD (valuation pending) | Gold/cocoa, first independence |
+| Guinea | GN | `africa-us-gn-guinea-master-litigation` | TBD (valuation pending) | Bauxite, coup |
+| Guinea-Bissau | GW | `africa-us-gw-guinea-bissau-master-litigation` | TBD (valuation pending) | Cashew, instability |
+| Kenya | KE | `africa-us-ke-kenya-master-litigation` | TBD (valuation pending) | Tech hub, post-election violence |
+| Lesotho | LS | `africa-us-ls-lesotho-master-litigation` | TBD (valuation pending) | Water exports |
+| Liberia | LR | `africa-us-lr-liberia-master-litigation` | TBD (valuation pending) | First republic, civil wars |
+| Libya | LY | `africa-us-ly-libya-master-litigation` | TBD (valuation pending) | Oil, NATO intervention |
+| Madagascar | MG | `africa-us-mg-madagascar-master-litigation` | TBD (valuation pending) | Biodiversity, crises |
+| Malawi | MW | `africa-us-mw-malawi-master-litigation` | TBD (valuation pending) | Agriculture, lake disputes |
+| Mali | ML | `africa-us-ml-mali-master-litigation` | TBD (valuation pending) | Sahel, gold, coups |
+| Mauritania | MR | `africa-us-mr-mauritania-master-litigation` | TBD (valuation pending) | Iron ore, slavery legacy |
+| Mauritius | MU | `africa-us-mu-mauritius-master-litigation` | TBD (valuation pending) | Financial hub, Chagos/ICJ |
+| Morocco | MA | `africa-us-ma-morocco-master-litigation` | TBD (valuation pending) | Western Sahara, phosphate |
+| Mozambique | MZ | `africa-us-mz-mozambique-master-litigation` | TBD (valuation pending) | Gas, civil war |
+| Namibia | NA | `africa-us-na-namibia-master-litigation` | TBD (valuation pending) | Uranium, German genocide |
+| Niger | NE | `africa-us-ne-niger-master-litigation` | TBD (valuation pending) | Uranium, coup |
+| Nigeria | NG | `africa-us-ng-nigeria-master-litigation` | TBD (valuation pending) | Oil, Biafra, largest economy |
+| Rwanda | RW | `africa-us-rw-rwanda-master-litigation` | TBD (valuation pending) | Genocide, recovery |
+| So Tom & Prncipe | ST | `africa-us-st-sao-tome-and-principe-master-litigation` | TBD (valuation pending) | Cocoa, small island |
+| Senegal | SN | `africa-us-sn-senegal-master-litigation` | TBD (valuation pending) | Stable democracy |
+| Seychelles | SC | `africa-us-sc-seychelles-master-litigation` | TBD (valuation pending) | Tourism, marine resources |
+| Sierra Leone | SL | `africa-us-sl-sierra-leone-master-litigation` | TBD (valuation pending) | Blood diamonds, civil war |
+| Somalia | SO | `africa-us-so-somalia-master-litigation` | TBD (valuation pending) | State collapse, piracy |
+| South Africa | ZA | `africa-us-za-south-africa-master-litigation` | TBD (valuation pending) | Apartheid, gold/platinum |
+| South Sudan | SS | `africa-us-ss-south-sudan-master-litigation` | TBD (valuation pending) | Oil, civil war |
+| Sudan | SD | `africa-us-sd-sudan-master-litigation` | TBD (valuation pending) | Secession, war, gold |
+| Tanzania | TZ | `africa-us-tz-tanzania-master-litigation` | TBD (valuation pending) | Gas, stability |
+| Togo | TG | `africa-us-tg-togo-master-litigation` | TBD (valuation pending) | Phosphate, dynasty |
+| Tunisia | TN | `africa-us-tn-tunisia-master-litigation` | TBD (valuation pending) | Arab Spring, democracy |
+| Uganda | UG | `africa-us-ug-uganda-master-litigation` | TBD (valuation pending) | Oil, Museveni |
+| Zambia | ZM | `africa-us-zm-zambia-master-litigation` | TBD (valuation pending) | Copper, debt |
+| Zimbabwe | ZW | `africa-us-zw-zimbabwe-master-litigation` | TBD (valuation pending) | Land reform, hyperinflation |
 
 </details>
 
@@ -840,102 +843,101 @@ Each jurisdiction below expands to show all repositories in that continental the
 
 | Country | ISO | Repository | Pool | Key Issues |
 |---------|-----|------------|------|------------|
-| Argentina | AR | `latam-ar-argentina-master-litigation` | TBD (valuation pending) | Dirty War, debt |
-| Bolivia | BO | `latam-bo-bolivia-master-litigation` | TBD (valuation pending) | Indigenous rights, gas |
-| Brazil | BR | `latam-br-brazil-master-litigation` | TBD (valuation pending) | Amazon, dictatorship |
-| Chile | CL | `latam-cl-chile-master-litigation` | TBD (valuation pending) | Pinochet, neoliberalism |
-| Colombia | CO | `latam-co-colombia-master-litigation` | TBD (valuation pending) | Conflict, coca |
-| Costa Rica | CR | `latam-cr-costa-rica-master-litigation` | TBD (valuation pending) | No military, environment |
-| Cuba | CU | `latam-cu-cuba-master-litigation` | TBD (valuation pending) | Embargo, sovereignty |
-| Dominica | DM | `latam-dm-dominica-master-litigation` | TBD (valuation pending) | Climate, hurricanes |
-| Dominican Republic | DO | `latam-do-dominican-republic-master-litigation` | TBD (valuation pending) | Haiti border, sugar |
-| Ecuador | EC | `latam-ec-ecuador-master-litigation` | TBD (valuation pending) | Oil, Rights of Nature |
-| El Salvador | SV | `latam-sv-el-salvador-master-litigation` | TBD (valuation pending) | Civil war, gangs |
-| Grenada | GD | `latam-gd-grenada-master-litigation` | TBD (valuation pending) | US invasion 1983 |
-| Guatemala | GT | `latam-gt-guatemala-master-litigation` | TBD (valuation pending) | Genocide, civil war |
-| Guyana | GY | `latam-gy-guyana-master-litigation` | TBD (valuation pending) | Oil, Venezuela border |
-| Haiti | HT | `latam-ht-haiti-master-litigation` | TBD (valuation pending) | First republic, occupation |
-| Honduras | HN | `latam-hn-honduras-master-litigation` | TBD (valuation pending) | Coup, migration |
-| Jamaica | JM | `latam-jm-jamaica-master-litigation` | TBD (valuation pending) | Reparations, debt |
-| Mexico | MX | `latam-mx-mexico-master-litigation` | TBD (valuation pending) | Drug war, NAFTA |
-| Nicaragua | NI | `latam-ni-nicaragua-master-litigation` | TBD (valuation pending) | Contra war, Ortega |
-| Panama | PA | `latam-pa-panama-master-litigation` | TBD (valuation pending) | Canal, invasion |
-| Paraguay | PY | `latam-py-paraguay-master-litigation` | TBD (valuation pending) | Hydro, Stroessner |
-| Peru | PE | `latam-pe-peru-master-litigation` | TBD (valuation pending) | Fujimori, Sendero |
-| Puerto Rico | PR | `latam-pr-puerto-rico-master-litigation` | TBD (valuation pending) | Territory, PROMESA, Maria |
-| Saint Kitts & Nevis | KN | `latam-kn-saint-kitts-and-nevis-master-litigation` | TBD (valuation pending) | Citizenship by investment |
-| Saint Lucia | LC | `latam-lc-saint-lucia-master-litigation` | TBD (valuation pending) | Tourism, climate |
-| Saint Vincent & Grenadines | VC | `latam-vc-saint-vincent-and-the-grenadines-master-litigation` | TBD (valuation pending) | Volcano, climate |
-| Suriname | SR | `latam-sr-suriname-master-litigation` | TBD (valuation pending) | Bauxite, coups |
-| Trinidad & Tobago | TT | `latam-tt-trinidad-and-tobago-master-litigation` | TBD (valuation pending) | Oil/gas, crime |
-| Uruguay | UY | `latam-uy-uruguay-master-litigation` | TBD (valuation pending) | Stable democracy |
-| Venezuela | VE | `latam-ve-venezuela-master-litigation` | TBD (valuation pending) | Oil, sanctions |
-| Antigua & Barbuda | AG | `latam-ag-antigua-and-barbuda-master-litigation` | TBD (valuation pending) | Climate, offshore |
-| Bahamas | BS | `latam-bs-bahamas-master-litigation` | TBD (valuation pending) | Tourism, tax haven |
-| Barbados | BB | `latam-bb-barbados-master-litigation` | TBD (valuation pending) | Climate, republic |
-| Belize | BZ | `latam-bz-belize-master-litigation` | TBD (valuation pending) | Guatemala claim |
-| Guyana | GY | `latam-gy-guyana-master-litigation` | TBD (valuation pending) | Oil discovery |
+| Argentina | AR | `latam-us-ar-argentina-master-litigation` | TBD (valuation pending) | Dirty War, debt |
+| Bolivia | BO | `latam-us-bo-bolivia-master-litigation` | TBD (valuation pending) | Indigenous rights, gas |
+| Brazil | BR | `latam-us-br-brazil-master-litigation` | TBD (valuation pending) | Amazon, dictatorship |
+| Chile | CL | `latam-us-cl-chile-master-litigation` | TBD (valuation pending) | Pinochet, neoliberalism |
+| Colombia | CO | `latam-us-co-colombia-master-litigation` | TBD (valuation pending) | Conflict, coca |
+| Costa Rica | CR | `latam-us-cr-costa-rica-master-litigation` | TBD (valuation pending) | No military, environment |
+| Cuba | CU | `latam-us-cu-cuba-master-litigation` | TBD (valuation pending) | Embargo, sovereignty |
+| Dominica | DM | `latam-us-dm-dominica-master-litigation` | TBD (valuation pending) | Climate, hurricanes |
+| Dominican Republic | DO | `latam-us-do-dominican-republic-master-litigation` | TBD (valuation pending) | Haiti border, sugar |
+| Ecuador | EC | `latam-us-ec-ecuador-master-litigation` | TBD (valuation pending) | Oil, Rights of Nature |
+| El Salvador | SV | `latam-us-sv-el-salvador-master-litigation` | TBD (valuation pending) | Civil war, gangs |
+| Grenada | GD | `latam-us-gd-grenada-master-litigation` | TBD (valuation pending) | US invasion 1983 |
+| Guatemala | GT | `latam-us-gt-guatemala-master-litigation` | TBD (valuation pending) | Genocide, civil war |
+| Guyana | GY | `latam-us-gy-guyana-master-litigation` | TBD (valuation pending) | Oil, Venezuela border |
+| Haiti | HT | `latam-us-ht-haiti-master-litigation` | TBD (valuation pending) | First republic, occupation |
+| Honduras | HN | `latam-us-hn-honduras-master-litigation` | TBD (valuation pending) | Coup, migration |
+| Jamaica | JM | `latam-us-jm-jamaica-master-litigation` | TBD (valuation pending) | Reparations, debt |
+| Mexico | MX | `latam-us-mx-mexico-master-litigation` | TBD (valuation pending) | Drug war, NAFTA |
+| Nicaragua | NI | `latam-us-ni-nicaragua-master-litigation` | TBD (valuation pending) | Contra war, Ortega |
+| Panama | PA | `latam-us-pa-panama-master-litigation` | TBD (valuation pending) | Canal, invasion |
+| Paraguay | PY | `latam-us-py-paraguay-master-litigation` | TBD (valuation pending) | Hydro, Stroessner |
+| Peru | PE | `latam-us-pe-peru-master-litigation` | TBD (valuation pending) | Fujimori, Sendero |
+| Puerto Rico | PR | `latam-us-pr-puerto-rico-master-litigation` | TBD (valuation pending) | Territory, PROMESA, Maria |
+| Saint Kitts & Nevis | KN | `latam-us-kn-saint-kitts-and-nevis-master-litigation` | TBD (valuation pending) | Citizenship by investment |
+| Saint Lucia | LC | `latam-us-lc-saint-lucia-master-litigation` | TBD (valuation pending) | Tourism, climate |
+| Saint Vincent & Grenadines | VC | `latam-us-vc-saint-vincent-and-the-grenadines-master-litigation` | TBD (valuation pending) | Volcano, climate |
+| Suriname | SR | `latam-us-sr-suriname-master-litigation` | TBD (valuation pending) | Bauxite, coups |
+| Trinidad & Tobago | TT | `latam-us-tt-trinidad-and-tobago-master-litigation` | TBD (valuation pending) | Oil/gas, crime |
+| Uruguay | UY | `latam-us-uy-uruguay-master-litigation` | TBD (valuation pending) | Stable democracy |
+| Venezuela | VE | `latam-us-ve-venezuela-master-litigation` | TBD (valuation pending) | Oil, sanctions |
+| Antigua & Barbuda | AG | `latam-us-ag-antigua-and-barbuda-master-litigation` | TBD (valuation pending) | Climate, offshore |
+| Bahamas | BS | `latam-us-bs-bahamas-master-litigation` | TBD (valuation pending) | Tourism, tax haven |
+| Barbados | BB | `latam-us-bb-barbados-master-litigation` | TBD (valuation pending) | Climate, republic |
+| Belize | BZ | `latam-us-bz-belize-master-litigation` | TBD (valuation pending) | Guatemala claim |
 
 </details>
 
 ---
 
-###  **Asia**  49 UN Member States
+###  **Asia**  48 Jurisdiction Repositories
 
 <details>
-<summary><strong>View All 49 Asian Jurisdictions (Including Middle East/GCC)</strong></summary>
+<summary><strong>View All 48 Asian Jurisdiction Repositories (Including Middle East/GCC)</strong></summary>
 
 | Country | ISO | Repository | Pool | Key Issues |
 |---------|-----|------------|------|------------|
-| Afghanistan | AF | `asia-af-afghanistan-master-litigation` | TBD (valuation pending) | War, Taliban, minerals |
-| Armenia | AM | `asia-am-armenia-master-litigation` | TBD (valuation pending) | Genocide, Karabakh |
-| Azerbaijan | AZ | `asia-az-azerbaijan-master-litigation` | TBD (valuation pending) | Oil, Karabakh |
-| Bahrain | BH | `asia-bh-bahrain-master-litigation` | TBD (valuation pending) | Uprising, finance |
-| Bangladesh | BD | `asia-bd-bangladesh-master-litigation` | TBD (valuation pending) | 1971 genocide, climate |
-| Bhutan | BT | `asia-bt-bhutan-master-litigation` | TBD (valuation pending) | GNH, hydro |
-| Brunei | BN | `asia-bn-brunei-master-litigation` | TBD (valuation pending) | Oil, monarchy |
-| Cambodia | KH | `asia-kh-cambodia-master-litigation` | TBD (valuation pending) | Khmer Rouge, logging |
-| China | CN | `asia-cn-china-master-litigation` | TBD (valuation pending) | Tibet, Xinjiang, century of humiliation |
-| Cyprus | CY | `asia-cy-cyprus-master-litigation` | TBD (valuation pending) | Division, gas |
-| Georgia | GE | `asia-ge-georgia-master-litigation` | TBD (valuation pending) | 2008 war, NATO |
-| India | IN | `asia-in-india-master-litigation` | TBD (valuation pending) | Partition, Kashmir, largest democracy |
-| Indonesia | ID | `asia-id-indonesia-master-litigation` | TBD (valuation pending) | 1965 killings, East Timor, palm oil |
-| Iran | IR | `asia-ir-iran-master-litigation` | TBD (valuation pending) | Revolution, nuclear, sanctions |
-| Iraq | IQ | `asia-iq-iraq-master-litigation` | TBD (valuation pending) | Wars, oil, ISIS |
-| Israel | IL | `asia-il-israel-master-litigation` | TBD (valuation pending) | Occupation, tech |
-| Japan | JP | `asia-jp-japan-master-litigation` | TBD (valuation pending) | WWII, occupation, Fukushima |
-| Jordan | JO | `asia-jo-jordan-master-litigation` | TBD (valuation pending) | Refugees, water |
-| Kazakhstan | KZ | `asia-kz-kazakhstan-master-litigation` | TBD (valuation pending) | Nuclear tests, Baikonur |
-| Kuwait | KW | `asia-kw-kuwait-master-litigation` | TBD (valuation pending) | 1990 invasion, fund |
-| Kyrgyzstan | KG | `asia-kg-kyrgyzstan-master-litigation` | TBD (valuation pending) | Tulip revolutions |
-| Laos | LA | `asia-la-laos-master-litigation` | TBD (valuation pending) | Secret War, UXO, dams |
-| Lebanon | LB | `asia-lb-lebanon-master-litigation` | TBD (valuation pending) | Civil war, port blast |
-| Malaysia | MY | `asia-my-malaysia-master-litigation` | TBD (valuation pending) | 1MDB, palm oil |
-| Maldives | MV | `asia-mv-maldives-master-litigation` | TBD (valuation pending) | Climate existential |
-| Mongolia | MN | `asia-mn-mongolia-master-litigation` | TBD (valuation pending) | Mining, democracy |
-| Myanmar | MM | `asia-mm-myanmar-master-litigation` | TBD (valuation pending) | Rohingya, coup |
-| Nepal | NP | `asia-np-nepal-master-litigation` | TBD (valuation pending) | Civil war, quakes |
-| North Korea | KP | `asia-kp-north-korea-master-litigation` | TBD (valuation pending) | Nuclear, sanctions |
-| Oman | OM | `asia-om-oman-master-litigation` | TBD (valuation pending) | Oil, sultanate |
-| Pakistan | PK | `asia-pk-pakistan-master-litigation` | TBD (valuation pending) | Partition, nuclear, terror |
-| Palestine | PS | `asia-ps-palestine-master-litigation` | TBD (valuation pending) | Occupation, ICC/ICJ |
-| Philippines | PH | `asia-ph-philippines-master-litigation` | TBD (valuation pending) | Marcos, drug war, SCS |
-| Qatar | QA | `asia-qa-qatar-master-litigation` | TBD (valuation pending) | LNG, blockade, World Cup |
-| Saudi Arabia | SA | `asia-sa-saudi-arabia-master-litigation` | TBD (valuation pending) | Oil, Yemen, Khashoggi |
-| Singapore | SG | `asia-sg-singapore-master-litigation` | TBD (valuation pending) | Finance hub, authoritarian |
-| South Korea | KR | `asia-kr-south-korea-master-litigation` | TBD (valuation pending) | Miracle on Han, democracy |
-| Sri Lanka | LK | `asia-lk-sri-lanka-master-litigation` | TBD (valuation pending) | Civil war, crisis |
-| Syria | SY | `asia-sy-syria-master-litigation` | TBD (valuation pending) | War, chemical weapons |
-| Taiwan | TW | `asia-tw-taiwan-master-litigation` | TBD (valuation pending) | Semiconductors, China claim |
-| Tajikistan | TJ | `asia-tj-tajikistan-master-litigation` | TBD (valuation pending) | Civil war, remittances |
-| Thailand | TH | `asia-th-thailand-master-litigation` | TBD (valuation pending) | Coups, forced labor |
-| Timor-Leste | TL | `asia-tl-timor-leste-master-litigation` | TBD (valuation pending) | Independence 2002 |
-| Turkey | TR | `asia-tr-turkey-master-litigation` | TBD (valuation pending) | Genocides, Kurds, NATO |
-| Turkmenistan | TM | `asia-tm-turkmenistan-master-litigation` | TBD (valuation pending) | Gas, neutrality |
-| UAE | AE | `asia-ae-united-arab-emirates-master-litigation` | TBD (valuation pending) | Diversification, Yemen |
-| Uzbekistan | UZ | `asia-uz-uzbekistan-master-litigation` | TBD (valuation pending) | Cotton, gold, Aral Sea |
-| Vietnam | VN | `asia-vn-vietnam-master-litigation` | TBD (valuation pending) | Wars, Agent Orange, Doi Moi |
-| Yemen | YE | `asia-ye-yemen-master-litigation` | TBD (valuation pending) | War, famine, cholera |
+| Afghanistan | AF | `asia-us-af-afghanistan-master-litigation` | TBD (valuation pending) | War, Taliban, minerals |
+| Armenia | AM | `asia-us-am-armenia-master-litigation` | TBD (valuation pending) | Genocide, Karabakh |
+| Azerbaijan | AZ | `asia-us-az-azerbaijan-master-litigation` | TBD (valuation pending) | Oil, Karabakh |
+| Bahrain | BH | `asia-us-bh-bahrain-master-litigation` | TBD (valuation pending) | Uprising, finance |
+| Bangladesh | BD | `asia-us-bd-bangladesh-master-litigation` | TBD (valuation pending) | 1971 genocide, climate |
+| Bhutan | BT | `asia-us-bt-bhutan-master-litigation` | TBD (valuation pending) | GNH, hydro |
+| Brunei | BN | `asia-us-bn-brunei-master-litigation` | TBD (valuation pending) | Oil, monarchy |
+| Cambodia | KH | `asia-us-kh-cambodia-master-litigation` | TBD (valuation pending) | Khmer Rouge, logging |
+| China | CN | `asia-us-cn-china-master-litigation` | TBD (valuation pending) | Tibet, Xinjiang, century of humiliation |
+| Cyprus | CY | `asia-us-cy-cyprus-master-litigation` | TBD (valuation pending) | Division, gas |
+| Georgia | GE | `asia-us-ge-georgia-master-litigation` | TBD (valuation pending) | 2008 war, NATO |
+| India | IN | `asia-us-in-india-master-litigation` | TBD (valuation pending) | Partition, Kashmir, largest democracy |
+| Indonesia | ID | `asia-us-id-indonesia-master-litigation` | TBD (valuation pending) | 1965 killings, East Timor, palm oil |
+| Iran | IR | `asia-us-ir-iran-master-litigation` | TBD (valuation pending) | Revolution, nuclear, sanctions |
+| Iraq | IQ | `asia-us-iq-iraq-master-litigation` | TBD (valuation pending) | Wars, oil, ISIS |
+| Israel | IL | asia-us-il-israel-master-litigation *(repository pending upload)* | TBD (valuation pending) | Occupation, tech |
+| Japan | JP | `asia-us-jp-japan-master-litigation` | TBD (valuation pending) | WWII, occupation, Fukushima |
+| Jordan | JO | `asia-us-jo-jordan-master-litigation` | TBD (valuation pending) | Refugees, water |
+| Kazakhstan | KZ | `asia-us-kz-kazakhstan-master-litigation` | TBD (valuation pending) | Nuclear tests, Baikonur |
+| Kuwait | KW | `asia-us-kw-kuwait-master-litigation` | TBD (valuation pending) | 1990 invasion, fund |
+| Kyrgyzstan | KG | `asia-us-kg-kyrgyzstan-master-litigation` | TBD (valuation pending) | Tulip revolutions |
+| Laos | LA | `asia-us-la-laos-master-litigation` | TBD (valuation pending) | Secret War, UXO, dams |
+| Lebanon | LB | `asia-us-lb-lebanon-master-litigation` | TBD (valuation pending) | Civil war, port blast |
+| Malaysia | MY | `asia-us-my-malaysia-master-litigation` | TBD (valuation pending) | 1MDB, palm oil |
+| Maldives | MV | `asia-us-mv-maldives-master-litigation` | TBD (valuation pending) | Climate existential |
+| Mongolia | MN | `asia-us-mn-mongolia-master-litigation` | TBD (valuation pending) | Mining, democracy |
+| Myanmar | MM | `asia-us-mm-myanmar-master-litigation` | TBD (valuation pending) | Rohingya, coup |
+| Nepal | NP | `asia-us-np-nepal-master-litigation` | TBD (valuation pending) | Civil war, quakes |
+| North Korea | KP | `asia-us-kp-north-korea-master-litigation` | TBD (valuation pending) | Nuclear, sanctions |
+| Oman | OM | `asia-us-om-oman-master-litigation` | TBD (valuation pending) | Oil, sultanate |
+| Pakistan | PK | `asia-us-pk-pakistan-master-litigation` | TBD (valuation pending) | Partition, nuclear, terror |
+| Palestine | PS | `asia-us-ps-palestine-master-litigation` | TBD (valuation pending) | Occupation, ICC/ICJ |
+| Philippines | PH | `asia-us-ph-philippines-master-litigation` | TBD (valuation pending) | Marcos, drug war, SCS |
+| Qatar | QA | `asia-us-qa-qatar-master-litigation` | TBD (valuation pending) | LNG, blockade, World Cup |
+| Saudi Arabia | SA | `asia-us-sa-saudi-arabia-master-litigation` | TBD (valuation pending) | Oil, Yemen, Khashoggi |
+| Singapore | SG | `asia-us-sg-singapore-master-litigation` | TBD (valuation pending) | Finance hub, authoritarian |
+| South Korea | KR | `asia-us-kr-south-korea-master-litigation` | TBD (valuation pending) | Miracle on Han, democracy |
+| Sri Lanka | LK | `asia-us-lk-sri-lanka-master-litigation` | TBD (valuation pending) | Civil war, crisis |
+| Syria | SY | `asia-us-sy-syria-master-litigation` | TBD (valuation pending) | War, chemical weapons |
+| Taiwan | TW | `asia-us-tw-taiwan-master-litigation` | TBD (valuation pending) | Semiconductors, China claim |
+| Tajikistan | TJ | `asia-us-tj-tajikistan-master-litigation` | TBD (valuation pending) | Civil war, remittances |
+| Thailand | TH | `asia-us-th-thailand-master-litigation` | TBD (valuation pending) | Coups, forced labor |
+| Timor-Leste | TL | `asia-us-tl-timor-leste-master-litigation` | TBD (valuation pending) | Independence 2002 |
+| Turkey | TR | `asia-us-tr-turkey-master-litigation` | TBD (valuation pending) | Genocides, Kurds, NATO |
+| Turkmenistan | TM | `asia-us-tm-turkmenistan-master-litigation` | TBD (valuation pending) | Gas, neutrality |
+| UAE | AE | `asia-us-ae-united-arab-emirates-master-litigation` | TBD (valuation pending) | Diversification, Yemen |
+| Uzbekistan | UZ | `asia-us-uz-uzbekistan-master-litigation` | TBD (valuation pending) | Cotton, gold, Aral Sea |
+| Vietnam | VN | `asia-us-vn-vietnam-master-litigation` | TBD (valuation pending) | Wars, Agent Orange, Doi Moi |
+| Yemen | YE | `asia-us-ye-yemen-master-litigation` | TBD (valuation pending) | War, famine, cholera |
 
 </details>
 
@@ -950,29 +952,29 @@ Each jurisdiction below expands to show all repositories in that continental the
 
 | Country | ISO | Repository | Pool | Key Issues |
 |---------|-----|------------|------|------------|
-| Papua New Guinea | PG | `pacific-pg-papua-new-guinea-master-litigation` | TBD (valuation pending) | Bougainville, mining |
-| Fiji | FJ | `pacific-fj-fiji-master-litigation` | TBD (valuation pending) | Coups, climate |
-| Solomon Islands | SB | `pacific-sb-solomon-islands-master-litigation` | TBD (valuation pending) | Tensions, logging |
-| Vanuatu | VU | `pacific-vu-vanuatu-master-litigation` | TBD (valuation pending) | Cyclones, climate |
-| Samoa | WS | `pacific-ws-samoa-master-litigation` | TBD (valuation pending) | First independence |
-| Tonga | TO | `pacific-to-tonga-master-litigation` | TBD (valuation pending) | Never colonized |
-| Kiribati | KI | `pacific-ki-kiribati-master-litigation` | TBD (valuation pending) | **Sea rise existential** |
-| Marshall Islands | MH | `pacific-mh-marshall-islands-master-litigation` | TBD (valuation pending) | **67 US nuclear tests** |
-| Palau | PW | `pacific-pw-palau-master-litigation` | TBD (valuation pending) | Nuclear-free constitution |
-| Micronesia (FSM) | FM | `pacific-fm-micronesia-fsm-master-litigation` | TBD (valuation pending) | 607 islands, COFA |
-| Tuvalu | TV | `pacific-tv-tuvalu-master-litigation` | TBD (valuation pending) | **.tv domain, sinking** |
-| Nauru | NR | `pacific-nr-nauru-master-litigation` | TBD (valuation pending) | Phosphate devastation |
-| Cook Islands | CK | `pacific-ck-cook-islands-master-litigation` | TBD (valuation pending) | NZ association, seabed mining |
-| Niue | NU | `pacific-nu-niue-master-litigation` | TBD (valuation pending) | Cyclone Heta |
+| Papua New Guinea | PG | `pacific-us-pg-papua-new-guinea-master-litigation` | TBD (valuation pending) | Bougainville, mining |
+| Fiji | FJ | `pacific-us-fj-fiji-master-litigation` | TBD (valuation pending) | Coups, climate |
+| Solomon Islands | SB | `pacific-us-sb-solomon-islands-master-litigation` | TBD (valuation pending) | Tensions, logging |
+| Vanuatu | VU | `pacific-us-vu-vanuatu-master-litigation` | TBD (valuation pending) | Cyclones, climate |
+| Samoa | WS | `pacific-us-ws-samoa-master-litigation` | TBD (valuation pending) | First independence |
+| Tonga | TO | `pacific-us-to-tonga-master-litigation` | TBD (valuation pending) | Never colonized |
+| Kiribati | KI | `pacific-us-ki-kiribati-master-litigation` | TBD (valuation pending) | **Sea rise existential** |
+| Marshall Islands | MH | `pacific-us-mh-marshall-islands-master-litigation` | TBD (valuation pending) | **67 US nuclear tests** |
+| Palau | PW | `pacific-us-pw-palau-master-litigation` | TBD (valuation pending) | Nuclear-free constitution |
+| Micronesia (FSM) | FM | `pacific-us-fm-micronesia-fsm-master-litigation` | TBD (valuation pending) | 607 islands, COFA |
+| Tuvalu | TV | `pacific-us-tv-tuvalu-master-litigation` | TBD (valuation pending) | **.tv domain, sinking** |
+| Nauru | NR | `pacific-us-nr-nauru-master-litigation` | TBD (valuation pending) | Phosphate devastation |
+| Cook Islands | CK | `pacific-us-ck-cook-islands-master-litigation` | TBD (valuation pending) | NZ association, seabed mining |
+| Niue | NU | `pacific-us-nu-niue-master-litigation` | TBD (valuation pending) | Cyclone Heta |
 
 **US Territories (4)**
 
 | Territory | ISO | Repository | Pool | Key Issues |
 |-----------|-----|------------|------|------------|
-| Guam | GU | `pacific-gu-guam-master-litigation` | TBD (valuation pending) | 1/3 land military, Chamorro rights |
-| US Virgin Islands | VI | `pacific-vi-us-virgin-islands-master-litigation` | TBD (valuation pending) | Hovensa, hurricanes |
-| American Samoa | AS | `pacific-as-american-samoa-master-litigation` | TBD (valuation pending) | **Only US nationals**, tuna |
-| Northern Mariana Islands | MP | `pacific-mp-northern-mariana-islands-master-litigation` | TBD (valuation pending) | Garment exploitation, Yutu |
+| Guam | GU | `pacific-us-gu-guam-master-litigation` | TBD (valuation pending) | 1/3 land military, Chamorro rights |
+| US Virgin Islands | VI | `pacific-us-vi-us-virgin-islands-master-litigation` | TBD (valuation pending) | Hovensa, hurricanes |
+| American Samoa | AS | `pacific-us-as-american-samoa-master-litigation` | TBD (valuation pending) | **Only US nationals**, tuna |
+| Northern Mariana Islands | MP | `pacific-us-mp-northern-mariana-islands-master-litigation` | TBD (valuation pending) | Garment exploitation, Yutu |
 
 </details>
 
@@ -985,7 +987,16 @@ Each jurisdiction below expands to show all repositories in that continental the
 
 | Jurisdiction | Repository | Pool | Key Issues |
 |--------------|------------|------|------------|
-| Descendants of Enslaved Africans (US) | `african-american-us-reparations-master-litigation` | TBD (valuation pending) | 1619-2026, 13th/14th Amendments, H.R. 40, wealth gap 10:1, mass incarceration, environmental racism |
+| Descendants of Enslaved Africans (US) | `turtle-island-us-african-american-reparations-master-litigation` | TBD (valuation pending) | 1619-2026, 13th/14th Amendments, H.R. 40, wealth gap 10:1, mass incarceration, environmental racism |
+| Portugal | `african-american-pt-reparations-master-litigation` | TBD (valuation pending) | Transatlantic slave trade, colonial rule |
+| Netherlands | `african-american-nl-reparations-master-litigation` | TBD (valuation pending) | Dutch colonial slavery, plantation economy |
+| United Kingdom | `african-american-gb-reparations-master-litigation` | TBD (valuation pending) | Transatlantic slave trade, colonial rule |
+| France | `african-american-fr-reparations-master-litigation` | TBD (valuation pending) | Colonial slavery, indemnity to former enslavers |
+| Spain | `african-american-es-reparations-master-litigation` | TBD (valuation pending) | Colonial slavery, imperial extraction |
+| Denmark | `african-american-dk-reparations-master-litigation` | TBD (valuation pending) | Danish West Indies, 1917 transfer to US |
+| Brazil | `african-american-br-reparations-master-litigation` | TBD (valuation pending) | Largest forced-arrival destination, abolition 1888 |
+| Royal African Company | `african-american-actor-royal-african-company-reparations-master-litigation` | TBD (valuation pending) | English chartered slave-trading monopoly |
+| Dutch West India Company (WIC) | `african-american-actor-dutch-wic-reparations-master-litigation` | TBD (valuation pending) | Dutch slave-trading and colonial company |
 
 </details>
 
@@ -998,10 +1009,60 @@ Each jurisdiction below expands to show all repositories in that continental the
 
 | Jurisdiction | Repository | Pool | Key Issues |
 |--------------|------------|------|------------|
-| Japanese American Internees | `domestic-ja-japanese-american-internees-master-litigation` | TBD (valuation pending) | EO 9066, 120K incarcerated, $20K redress incomplete |
-| Nuclear Downwinders | `domestic-dw-nuclear-downwinders-master-litigation` | TBD (valuation pending) | 1,054 tests, 600K+ exposed, RECA partial |
-| Guantanamo Detainees | `domestic-gt-guantanamo-detainees-master-litigation` | TBD (valuation pending) | 780 held, torture, indefinite detention |
-| Extraordinary Rendition Victims | `domestic-er-extraordinary-rendition-victims-master-litigation` | TBD (valuation pending) | 100+ rendered, black sites, no accountability |
+| Japanese American Internees | `turtle-island-us-ja-japanese-american-internees-master-litigation` | TBD (valuation pending) | EO 9066, 120K incarcerated, $20K redress incomplete |
+| Nuclear Downwinders | `turtle-island-us-dw-nuclear-downwinders-master-litigation` | TBD (valuation pending) | 1,054 tests, 600K+ exposed, RECA partial |
+| Guantanamo Detainees | `turtle-island-us-gt-guantanamo-detainees-master-litigation` | TBD (valuation pending) | 780 held, torture, indefinite detention |
+| Extraordinary Rendition Victims | `turtle-island-us-er-extraordinary-rendition-victims-master-litigation` | TBD (valuation pending) | 100+ rendered, black sites, no accountability |
+
+</details>
+
+---
+
+###  **Current Events: West Papua (Melanesia)**
+
+<details>
+<summary><strong>View All 10 West Papua Current-Event Repositories</strong></summary>
+
+| Jurisdiction | Repository | Pool | Key Issues |
+|--------------|------------|------|------------|
+| West Papua (master) | `current-pacific-us-west-papua-master-litigation` | TBD (valuation pending) | Master framework for current-event West Papua claims |
+| Melanesia / New Guinea (master) | `melanesia-id-west-papua-new-guinea-master-litigation` | TBD (valuation pending) | Regional master litigation framework |
+| Belgium - M113 rockets | `current-pacific-be-id-west-papua-m113-rockets` | TBD (valuation pending) | Arms transfers; verification required |
+| Switzerland - small arms | `current-pacific-ch-id-west-papua-small-arms` | TBD (valuation pending) | Arms transfers; verification required |
+| Germany - Leopard tanks | `current-pacific-de-id-west-papua-leopard-tanks` | TBD (valuation pending) | Arms transfers; verification required |
+| France - Thales arms transfers | `current-pacific-fr-id-west-papua-thales-arms-transfers` | TBD (valuation pending) | Arms transfers; verification required |
+| United Kingdom - BP Tangguh arms | `current-pacific-gb-id-west-papua-bp-tangguh-arms` | TBD (valuation pending) | Arms transfers; verification required |
+| Israel - surveillance arms supply | `current-pacific-il-id-west-papua-surveillance-arms-supply` | TBD (valuation pending) | Arms transfers; verification required |
+| Serbia - Krusik mortars | `current-pacific-rs-id-west-papua-krusik-mortars` | TBD (valuation pending) | Arms transfers; verification required |
+| Russia - arms exports (Biak) | `current-pacific-ru-id-west-papua-arms-exports-biak` | TBD (valuation pending) | Arms transfers; verification required |
+
+</details>
+
+---
+
+###  **Current Events: North America**
+
+<details>
+<summary><strong>North America Current-Event Repository</strong></summary>
+
+| Jurisdiction | Repository | Pool | Key Issues |
+|--------------|------------|------|------------|
+| Middletown, Iowa - lead azide detonation | `north-america-us-ia-middletown-lead-azide-detonation-master-litigation` | TBD (valuation pending) | Industrial incident; verification required |
+
+</details>
+
+---
+
+###  **Operations & Meta**
+
+<details>
+<summary><strong>Organization, Registry and Mirroring Repositories</strong></summary>
+
+| Purpose | Repository | Notes |
+|---------|------------|-------|
+| Organization profile | `GlobalRestitutionAlliance` | This profile and org-level documents |
+| Meta-repo registry | `ops-meta-repo-registry` | Naming contract and machine-readable repository registry |
+| Torrent mirroring | `torrent-mirroring` | Fork of ddosecrets/torrent-mirroring: public-archive torrent mirroring guide |
 
 </details>
 
@@ -1062,7 +1123,7 @@ git tag -v v1.0.0
 
 | Metric | Value |
 |--------|-------|
-| **Total Repositories** | 756 |
+| **Total Repositories** | 779 |
 | **Total Files** | 33,000+ |
 | **Total Lines** | 2.4M+ |
 | **Restitution Pool (Aggregate)** | $6.5T+ |
@@ -1091,4 +1152,4 @@ We welcome contributions from legal scholars, historians, technologists, and aff
 
 ---
 
-*Last updated: 2026-11-21 | 756 repositories | 7 regions | 6 continents | GRA litigation framework parity rollout in progress across all campaign workspaces*
+*Last updated: 2026-12-20 | 779 repositories | 7 regions | 6 continents | GRA litigation framework parity rollout in progress across all campaign workspaces*
