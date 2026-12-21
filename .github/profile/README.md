@@ -18,13 +18,14 @@ The Global Restitution Alliance (GRA) maintains a comprehensive, open-source leg
 | **Asia** | 48 | 48 jurisdiction repositories (including Middle East/GCC) |
 | **Pacific Islands** | 18 | 14 sovereign nations + 4 US territories (Guam, USVI, American Samoa, CNMI) |
 | **Polynesia (Hawaii)** | 1 | Hawaii master framework; `moana` retained as the native Polynesian term |
+| **West Papua - Netherlands Colonial Master** | 1 | Dutch conduct 1600s-1962; `pacific-nl-west-papua-master-litigation` |
 | **African American Reparations** | 10 | Descendants of enslaved Africans in the US: master framework + 9 targeted filings |
 | **Domestic Victims** | 4 | Japanese American internees, nuclear downwinders, Guantanamo detainees, extraordinary rendition victims |
 | **Current Events (West Papua)** | 10 | Arms-transfer and unrest investigations across 10 Pacific repositories |
 | **North America (Current Event)** | 1 | Middletown, Iowa lead azide detonation |
 | **Operations & Meta** | 3 | Organization profile, meta-repo registry, torrent mirroring |
 
-**Total: 780 repositories** (actively uploading)
+**Total: 781 repositories** (actively uploading)
 
 ### Repository Contents
 
@@ -544,7 +545,7 @@ git tag -v v1.0.0
 
 | Metric | Value |
 |--------|-------|
-| **Total Repositories** | 780 |
+| **Total Repositories** | 781 |
 | **Total Files** | 33,000+ |
 | **Total Lines** | 2.4M+ |
 | **Restitution Pool (Aggregate)** | $6.5T+ |
@@ -573,4 +574,4 @@ We welcome contributions from legal scholars, historians, technologists, and aff
 
 ---
 
-*Last updated: 2026-12-20 | 780 repositories | 7 regions | 6 continents | 193/193 UN members mapped*
+*Last updated: 2026-12-21 | 781 repositories | 7 regions | 6 continents | 193/193 UN members mapped*
