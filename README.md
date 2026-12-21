@@ -2,7 +2,7 @@
 
 **Open-source litigation infrastructure for historical justice, reparations, and restitution.**
 
-Global Restitution Alliance (GRA) maintains ready-to-use campaign frameworks across 783 repositories - giving communities, counsel, and partner organizations a structured starting point for research, evidence organization, and claims development.
+Global Restitution Alliance (GRA) maintains ready-to-use campaign frameworks across 784 repositories - giving communities, counsel, and partner organizations a structured starting point for research, evidence organization, and claims development.
 
 ## Current Status
 
@@ -23,14 +23,14 @@ Global Restitution Alliance (GRA) maintains ready-to-use campaign frameworks acr
 | **Asia** | 48 | 48 jurisdiction repositories (including Middle East/GCC) |
 | **Pacific Islands** | 18 | 14 sovereign nations + 4 US territories (Guam, USVI, American Samoa, CNMI) |
 | **Polynesia (Hawaii)** | 1 | Hawaii master framework; `moana` retained as the native Polynesian term |
-| **West Papua - Oppressor Masters** | 3 | Netherlands (1600s-1962), Japan (1942-45), Australia/Britain (1884-1975): `pacific-nl-west-papua-master-litigation`, `pacific-jp-west-papua-master-litigation`, `pacific-au-west-papua-master-litigation` |
+| **New Guinea - Oppressor Masters** | 4 | Netherlands (1600s-1962), Japan (1942-45), Australia/Britain (1884-1975), Germany (1884-1914): `pacific-nl-...`, `pacific-jp-...`, `pacific-au-...`, `pacific-de-new-guinea-master-litigation` |
 | **African American Reparations** | 10 | Descendants of enslaved Africans in the US: master framework + 9 targeted filings (7 states, 2 corporate actors) |
 | **Domestic Victims** | 4 | Japanese American internees, nuclear downwinders, Guantanamo detainees, extraordinary rendition victims |
 | **Current Events (West Papua)** | 10 | Arms-transfer and unrest investigations across 10 Pacific repositories |
 | **North America (Current Event)** | 1 | Middletown, Iowa lead azide detonation |
 | **Operations & Meta** | 3 | Organization profile, meta-repo registry, torrent mirroring |
 
-**Total: 783 repositories** (actively uploading)
+**Total: 784 repositories** (actively uploading)
 
 ### Repository Contents
 
@@ -1124,7 +1124,7 @@ git tag -v v1.0.0
 
 | Metric | Value |
 |--------|-------|
-| **Total Repositories** | 783 |
+| **Total Repositories** | 784 |
 | **Total Files** | 33,000+ |
 | **Total Lines** | 2.4M+ |
 | **Restitution Pool (Aggregate)** | $6.5T+ |
@@ -1153,4 +1153,4 @@ We welcome contributions from legal scholars, historians, technologists, and aff
 
 ---
 
-*Last updated: 2026-12-21 | 783 repositories | 7 regions | 6 continents | GRA litigation framework parity rollout in progress across all campaign workspaces*
+*Last updated: 2026-12-21 | 784 repositories | 7 regions | 6 continents | GRA litigation framework parity rollout in progress across all campaign workspaces*
