@@ -20,7 +20,7 @@ Global Restitution Alliance (GRA) maintains ready-to-use campaign frameworks acr
 | **Turtle Island (Indigenous Nations)** | 597 | BIA-recognized tribes across 12 regions: Alaska (228), Pacific (103), Western (53), Northwest (45), Eastern (37), Midwest (36), Southwest (25), Southern Plains (24), Eastern Oklahoma (20), Great Plains (16), Rocky Mountain (9), Navajo (1) |
 | **Latin America** | 34 | All 33 sovereign nations + Puerto Rico (US territory) |
 | **Africa** | 54 | All 54 AU member states (ISO 3166-1 Alpha-2 mapped) |
-| **Asia** | 48 | 48 jurisdiction repositories (including Middle East/GCC); Israel repository pending upload |
+| **Asia** | 48 | 48 jurisdiction repositories (including Middle East/GCC) |
 | **Pacific Islands** | 18 | 14 sovereign nations + 4 US territories (Guam, USVI, American Samoa, CNMI) |
 | **African American Reparations** | 10 | Descendants of enslaved Africans in the US: master framework + 9 targeted filings (7 states, 2 corporate actors) |
 | **Domestic Victims** | 4 | Japanese American internees, nuclear downwinders, Guantanamo detainees, extraordinary rendition victims |
@@ -904,7 +904,6 @@ Each jurisdiction below expands to show all repositories in that continental the
 | Indonesia | ID | `asia-us-id-indonesia-master-litigation` | TBD (valuation pending) | 1965 killings, East Timor, palm oil |
 | Iran | IR | `asia-us-ir-iran-master-litigation` | TBD (valuation pending) | Revolution, nuclear, sanctions |
 | Iraq | IQ | `asia-us-iq-iraq-master-litigation` | TBD (valuation pending) | Wars, oil, ISIS |
-| Israel | IL | asia-us-il-israel-master-litigation *(repository pending upload)* | TBD (valuation pending) | Occupation, tech |
 | Japan | JP | `asia-us-jp-japan-master-litigation` | TBD (valuation pending) | WWII, occupation, Fukushima |
 | Jordan | JO | `asia-us-jo-jordan-master-litigation` | TBD (valuation pending) | Refugees, water |
 | Kazakhstan | KZ | `asia-us-kz-kazakhstan-master-litigation` | TBD (valuation pending) | Nuclear tests, Baikonur |
